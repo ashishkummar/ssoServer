@@ -1,0 +1,8 @@
+<h2>App <%= client_id %> wants access to your profile</h2>
+<form method="POST" action="/consent">
+  <input type="hidden" name="user_id" value="<%= user_id %>" />
+  <input type="hidden" name="redirect_uri" value="<%= redirect_uri %>" />
+  <input type="hidden" name="client_id" value="<%= client_id %>" />
+  <button type="submit" name="allow" value="yes">Allow</button>
+  <button type="submit" name="allow" value="no">Deny</button>
+</form>
